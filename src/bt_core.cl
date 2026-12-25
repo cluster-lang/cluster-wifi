@@ -2,7 +2,7 @@
 
 import std.sys
 import std.strings
-import "wifi_core.cl"
+import wifi_core
 
 model BtAdapter:
     name: string

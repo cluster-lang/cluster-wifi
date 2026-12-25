@@ -3,10 +3,10 @@
 import std.sys
 import std.fs
 import std.strings
-import "wifi_core.cl"
-import "bt_core.cl"
-import "link_guard.cl"
-import "netlink_native.cl"
+import wifi_core
+import bt_core
+import link_guard
+import netlink_native
 
 extern fn getenv(name: string) -> ptr
 

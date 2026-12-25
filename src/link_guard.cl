@@ -1,7 +1,7 @@
 // cl-wireless: Upgraded Link Guard, Channel Congestion Analyzer & Multi-Link Ranking
 
-import "wifi_core.cl"
-import "bt_core.cl"
+import wifi_core
+import bt_core
 
 fn link_score_wifi(w: WifiLink) -> (int, string):
     if w.operstate != "up":
